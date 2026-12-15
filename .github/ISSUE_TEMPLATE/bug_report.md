@@ -1,6 +1,6 @@
 ---
 name: Bug Report
-about: Report a bug in Tortoises
+about: Report a bug in TSL's Backpacks.
 title: "[Bug]: "
 labels: bug
 assignees: ''
@@ -17,7 +17,7 @@ A clear and concise description of what happened.
 - **Tortoises Version:** (e.g. 1.2.1)
 - **GeckoLib Version:** (e.g. 4.7.7, 4.8.6)
 - **Singleplayer or Multiplayer:** (Singleplayer / Dedicated Server / LAN)
-- **Other Mods Installed:** (List any relevant mods, or note if reproduced with only Tortoises + GeckoLib)
+- **Other Mods Installed:** (List any relevant mods)
 
 **To Reproduce**
 Steps to reproduce the behavior:
